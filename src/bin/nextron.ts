@@ -9,5 +9,5 @@ program
   .version(pkg.version)
   .command('dev', 'Start development process', { isDefault: true })
   .command('build', 'Build the electron app for release')
-  .command('init', 'Init scaffolds for first electron + next.js app')
+  .command('init <name>', 'Init scaffolds for first electron + next.js app')
   .parse(process.argv)
