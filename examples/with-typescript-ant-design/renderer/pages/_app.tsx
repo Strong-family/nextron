@@ -1,18 +1,18 @@
-import type { AppProps } from 'next/app'
-import Head from 'next/head'
+import React from 'react';
+import type { AppProps } from 'next/app';
+import Head from 'next/head';
 
 import 'antd/dist/antd.css';
 
-const MyApp = ({ Component, pageProps }: AppProps) => {
+function MyApp({ Component, pageProps }: AppProps) {
   return (
-    <>
+    <React.Fragment>
       <Head>
-        <title>Home - Nextron (with-typescript-ant-design)</title>
+        <meta name='viewport' content='width=device-width, initial-scale=1' />
       </Head>
-
       <Component {...pageProps} />
-    </>
-  )
+    </React.Fragment>
+  );
 }
 
-export default MyApp
+export default MyApp;
